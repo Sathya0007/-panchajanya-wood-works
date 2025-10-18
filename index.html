@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Panchajanya Wood Works</title>
+<meta name="description" content="Trusted carpentry services in Bangalore"/>
+<link rel="icon" href="favicon.svg"/>
+<link rel="stylesheet" href="style.css"/>
+</head><body>
+<div class="container">
+<header>
+  <div class="brand"><img src="logo.svg" alt="logo"><div style="font-size:14px;color:var(--muted)">Trusted Carpentry & Woodwork</div></div>
+  <nav><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div>
+    <h1>Your Trusted Carpentry Experts in Bangalore</h1>
+    <p>Precision craftsmanship, reliable service, and beautiful woodwork — from repairs to custom furniture.</p>
+    <a class="btn" href="#contact">Request a Quote</a>
+    <a class="btn" href="#gallery" style="background:rgba(255,255,255,0.95);color:#222;margin-left:8px">View Our Work</a>
+  </div>
+  <aside class="card visible"><strong>Contact</strong><p style="margin-top:8px;color:var(--muted)">Panchajanya Wood Works<br/>Ayyappa Nagar Circle, KR Puram, Bangalore - 560036</p><p style="margin-top:8px"><strong>Helpline:</strong> <a href="tel:+91974044050">+91 974044050</a></p><p style="margin-top:6px"><strong>Email:</strong> <a href="mailto:satyaprasadojha2@gmail.com">satyaprasadojha2@gmail.com</a></p></aside>
+</section>
+<section id="about" class="card" style="margin-top:18px"><h2>About Us</h2><p style="color:var(--muted);margin-top:8px">At Panchajanya Wood Works, we deliver high-quality carpentry with a focus on trust, durability, and craftsmanship. We handle custom furniture, repairs, installations and restoration for homes and businesses in Bangalore.</p></section>
+<section id="services"><h2 style="margin-top:18px">Our Services</h2><div class="services"><div class="service card"><h3>Custom Furniture & Wardrobes</h3><p style="color:var(--muted)">Tailored storage and furniture solutions to suit your space.</p></div><div class="service card"><h3>Door & Window Repairs</h3><p style="color:var(--muted)">Quick and reliable fixes for doors, frames and joints.</p></div><div class="service card"><h3>Polishing & Restoration</h3><p style="color:var(--muted)">Surface refinishing, sanding and protective finishes.</p></div><div class="service card"><h3>Modular Fittings & Installations</h3><p style="color:var(--muted)">Fittings, installations and all-around carpentry solutions.</p></div><div class="service card"><h3>General Carpentry</h3><p style="color:var(--muted)">Small repairs, maintenance and onsite fixes.</p></div></div></section>
+<section id="gallery"><h2 style="margin-top:18px">Gallery</h2><div class="gallery-grid"><img src="images/image1.svg" alt="custom cabinets"><img src="images/image2.svg" alt="workshop tools"><img src="images/image3.svg" alt="built-in wardrobe"><img src="images/image4.svg" alt="furniture repair"><img src="images/image5.svg" alt="polishing"><img src="images/image6.svg" alt="restoration"></div></section>
+<section id="testimonials" class="card" style="margin-top:18px"><h2>Testimonials</h2><blockquote style="color:var(--muted);margin-top:8px">“Excellent workmanship and timely delivery.”</blockquote><blockquote style="color:var(--muted);margin-top:8px">“They designed our custom wardrobe perfectly.”</blockquote><blockquote style="color:var(--muted);margin-top:8px">“Professional and trustworthy carpenters — highly recommend.”</blockquote></section>
+<section id="contact" style="margin-top:18px"><h2>Contact & Get a Quote</h2><div class="contact-grid"><form class="card" action="https://formsubmit.co/satyaprasadojha2@gmail.com" method="POST"><input type="hidden" name="_subject" value="New quote request from website"><input type="hidden" name="_captcha" value="false"><label for="name">Name</label><input id="name" name="name" required><label for="email">Email</label><input id="email" name="email" type="email"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" required><label for="message">Project details</label><textarea id="message" name="message" rows="5" required></textarea><button type="submit" class="btn">Send Request</button></form><aside class="card visible"><h3>Find Us</h3><div style="margin-top:8px"><iframe title="map" width="100%" height="220" frameborder="0" style="border:0" src="https://www.google.com/maps?q=Panchajanya%20Wood%20Works%20Ayyappa%20Nagar%20Circle%20KR%20Puram%20Bangalore%20560036&output=embed" allowfullscreen></iframe></div><div style="margin-top:8px"><strong>Helpline:</strong> <a href="tel:+91974044050">+91 974044050</a></div><div style="margin-top:6px"><strong>Email:</strong> <a href="mailto:satyaprasadojha2@gmail.com">satyaprasadojha2@gmail.com</a></div><div style="margin-top:6px"><strong>Social:</strong> <span style="color:var(--muted)">Coming Soon</span></div></aside></div></section>
+</main><footer><div>© <span id="year"></span> Panchajanya Wood Works — Trusted Carpenters in Bangalore</div></footer></div><script>document.getElementById('year').textContent=new Date().getFullYear();const cards=document.querySelectorAll('.card');const imgs=document.querySelectorAll('.gallery-grid img');function onScroll(){const winBottom=window.scrollY+window.innerHeight;cards.forEach(c=>{if(c.offsetTop<winBottom-60)c.classList.add('visible');});imgs.forEach(i=>{if(i.offsetTop<winBottom-60)i.classList.add('visible');});}window.addEventListener('scroll',onScroll);window.addEventListener('load',onScroll);</script></body></html>
